@@ -25,7 +25,7 @@ Two people used it, and only lightly. Two problems showed up:
 1. **Friction.** A web app you have to open is easy to forget, even with reminders.
 2. **No reason to switch.** Both users already tracked food in an established app with the same core features. Better habit design wasn't enough to make them move.
 
-The AI coach didn't solve this either. Any general chatbot can give the same advice, so a coach is a feature, not a reason to switch.
+An AI coach wouldn't have fixed this either. Any general chatbot can give the same advice, so a coach is a feature, not a reason to switch.
 
 ## What the market looked like (December 2026)
 
