@@ -55,7 +55,7 @@ flowchart LR
 
 ## Status
 
-Version 1 was built in July 2026 and piloted with two users. A native mobile app is the longer-term goal.
+Version 1 was built in July 2026 and piloted with two users. Closed in December 2026: see the [case study](docs/case-study.md).
 
 ## Stack
 
